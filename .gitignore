@@ -1,0 +1,14 @@
+# Data-heavy inputs/outputs
+clips_safe/clips/
+data/raw/
+data/processed/
+data/mfa_out/
+data/report/candidate_counts.csv
+data/report/missing_phone_tier.txt
+data/report/tier_inventory.json
+data/report/unknown_phones.txt
+data/work/
+
+# Python caches
+__pycache__/
+*.pyc

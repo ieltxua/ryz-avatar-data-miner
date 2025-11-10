@@ -1,0 +1,19 @@
+classes:
+  PBM: [P, B, M]
+  FV: [F, V]
+  TH: [TH, DH]
+  TD_SZ: [T, D, S, Z]
+  KG: [K, G]
+  CHJSH: [CH, JH, SH, ZH]
+  L: [L]
+  R: [R, ER]
+  W: [W]
+  Y: [Y] # ← FIXED: removed bogus YU and JH?
+  N: [N]
+  NG: [NG]
+  AA: [AA, AO, AH]
+  EH: [EH, EY, AE]
+  IH: [IH, IY, IX]
+  OH: [OW] # ← FIXED: AO was duplicated; keep AO under AA
+  UH: [UH, UW]
+  SIL: [SIL, SPN, NSN, SILENCE]

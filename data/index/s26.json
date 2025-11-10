@@ -1,0 +1,802 @@
+[
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pbwq5n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pbwq5n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pbwq5n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pbwq5n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sbwi2s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sbwi2s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sbwi2s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sbwi2s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pgar7n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pgar7n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pgar7n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pgar7n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pwij9n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pwij9n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pwij9n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pwij9n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sgaz4p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sgaz4p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sgaz4p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sgaz4p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sbio3s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sbio3s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sbio3s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sbio3s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pwaz4p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pwaz4p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pwaz4p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pwaz4p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sbwc6p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sbwc6p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sbwc6p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sbwc6p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pgas7n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pgas7n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pgas7n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pgas7n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pwak6p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pwak6p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pwak6p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pwak6p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "prax7p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_prax7p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_prax7p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_prax7p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sgwlzn",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sgwlzn.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sgwlzn.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sgwlzn.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lrig5s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lrig5s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lrig5s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lrig5s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sbab8n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sbab8n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sbab8n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sbab8n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "bwij1a",
+    "video": "data/work/s26/lombardgrid/front/s26_l_bwij1a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_bwij1a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_bwij1a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "srwx2s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_srwx2s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_srwx2s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_srwx2s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lwbl9n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lwbl9n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lwbl9n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lwbl9n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pwiq1a",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pwiq1a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pwiq1a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pwiq1a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "bgwy1p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_bgwy1p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_bgwy1p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_bgwy1p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "brav5s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_brav5s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_brav5s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_brav5s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lrim1a",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lrim1a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lrim1a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lrim1a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lwaa7p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lwaa7p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lwaa7p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lwaa7p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lgaf9s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lgaf9s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lgaf9s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lgaf9s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lwat2p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lwat2p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lwat2p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lwat2p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pbik4n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pbik4n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pbik4n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pbik4n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pwwazp",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pwwazp.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pwwazp.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pwwazp.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "bgbozn",
+    "video": "data/work/s26/lombardgrid/front/s26_l_bgbozn.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_bgbozn.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_bgbozn.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sgiv3n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sgiv3n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sgiv3n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sgiv3n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pgar7n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pgar7n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pgar7n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pgar7n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pwij9n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pwij9n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pwij9n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pwij9n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sgaz4p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sgaz4p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sgaz4p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sgaz4p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pbwq5n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pbwq5n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pbwq5n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pbwq5n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sbwi2s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sbwi2s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sbwi2s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sbwi2s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pwaz4p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pwaz4p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pwaz4p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pwaz4p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sbio3s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sbio3s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sbio3s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sbio3s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pgas7n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pgas7n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pgas7n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pgas7n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sbwc6p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sbwc6p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sbwc6p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sbwc6p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lrig5s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lrig5s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lrig5s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lrig5s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pwak6p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pwak6p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pwak6p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pwak6p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sgwlzn",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sgwlzn.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sgwlzn.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sgwlzn.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "prax7p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_prax7p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_prax7p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_prax7p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "srwx2s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_srwx2s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_srwx2s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_srwx2s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "bwij1a",
+    "video": "data/work/s26/lombardgrid/front/s26_p_bwij1a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_bwij1a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_bwij1a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sbab8n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sbab8n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sbab8n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sbab8n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pwiq1a",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pwiq1a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pwiq1a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pwiq1a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "brav5s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_brav5s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_brav5s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_brav5s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "bgwy1p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_bgwy1p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_bgwy1p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_bgwy1p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lrim1a",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lrim1a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lrim1a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lrim1a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lwbl9n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lwbl9n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lwbl9n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lwbl9n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lwat2p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lwat2p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lwat2p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lwat2p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lgaf9s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lgaf9s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lgaf9s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lgaf9s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lwaa7p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lwaa7p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lwaa7p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lwaa7p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "pwwazp",
+    "video": "data/work/s26/lombardgrid/front/s26_p_pwwazp.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_pwwazp.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_pwwazp.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "pbik4n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_pbik4n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_pbik4n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_pbik4n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "bgbozn",
+    "video": "data/work/s26/lombardgrid/front/s26_p_bgbozn.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_bgbozn.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_bgbozn.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sgiv3n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sgiv3n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sgiv3n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sgiv3n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "bwwm8s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_bwwm8s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_bwwm8s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_bwwm8s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "swid3s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_swid3s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_swid3s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_swid3s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "bwah8p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_bwah8p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_bwah8p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_bwah8p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sgwd8n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sgwd8n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sgwd8n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sgwd8n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lrbu6a",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lrbu6a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lrbu6a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lrbu6a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sgbf4s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sgbf4s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sgbf4s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sgbf4s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "bbwh5p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_bbwh5p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_bbwh5p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_bbwh5p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sbbi2s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sbbi2s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sbbi2s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sbbi2s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lrwrzs",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lrwrzs.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lrwrzs.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lrwrzs.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "bbanza",
+    "video": "data/work/s26/lombardgrid/front/s26_p_bbanza.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_bbanza.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_bbanza.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lwis7s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lwis7s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lwis7s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lwis7s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "srwp5p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_srwp5p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_srwp5p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_srwp5p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sgab6a",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sgab6a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sgab6a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sgab6a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lbbt3p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lbbt3p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lbbt3p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lbbt3p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "lgbn4n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_lgbn4n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_lgbn4n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_lgbn4n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "swiy3s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_swiy3s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_swiy3s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_swiy3s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sbbp9p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sbbp9p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sbbp9p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sbbp9p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sbag2a",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sbag2a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sbag2a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sbag2a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "brbu9a",
+    "video": "data/work/s26/lombardgrid/front/s26_l_brbu9a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_brbu9a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_brbu9a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "prwe8s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_prwe8s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_prwe8s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_prwe8s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "brbc1s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_brbc1s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_brbc1s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_brbc1s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "prbe6s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_prbe6s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_prbe6s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_prbe6s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sgwd8n",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sgwd8n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sgwd8n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sgwd8n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "bwah8p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_bwah8p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_bwah8p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_bwah8p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "swid3s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_swid3s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_swid3s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_swid3s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "bwwm8s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_bwwm8s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_bwwm8s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_bwwm8s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sgbf4s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sgbf4s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sgbf4s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sgbf4s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lrbu6a",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lrbu6a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lrbu6a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lrbu6a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "sbbi2s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_sbbi2s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_sbbi2s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_sbbi2s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "bbwh5p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_bbwh5p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_bbwh5p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_bbwh5p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lwis7s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lwis7s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lwis7s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lwis7s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "srwp5p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_srwp5p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_srwp5p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_srwp5p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lrwrzs",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lrwrzs.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lrwrzs.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lrwrzs.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "bbanza",
+    "video": "data/work/s26/lombardgrid/front/s26_l_bbanza.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_bbanza.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_bbanza.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "swiy3s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_swiy3s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_swiy3s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_swiy3s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sbbp9p",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sbbp9p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sbbp9p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sbbp9p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lbbt3p",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lbbt3p.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lbbt3p.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lbbt3p.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sgab6a",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sgab6a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sgab6a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sgab6a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "lgbn4n",
+    "video": "data/work/s26/lombardgrid/front/s26_p_lgbn4n.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_lgbn4n.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_lgbn4n.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "brbu9a",
+    "video": "data/work/s26/lombardgrid/front/s26_p_brbu9a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_brbu9a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_brbu9a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "sbag2a",
+    "video": "data/work/s26/lombardgrid/front/s26_l_sbag2a.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_sbag2a.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_sbag2a.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "l",
+    "utt": "prwe8s",
+    "video": "data/work/s26/lombardgrid/front/s26_l_prwe8s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_l_prwe8s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_l_prwe8s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "prbe6s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_prbe6s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_prbe6s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_prbe6s.json"
+  },
+  {
+    "speaker": "s26",
+    "cond": "p",
+    "utt": "brbc1s",
+    "video": "data/work/s26/lombardgrid/front/s26_p_brbc1s.mov",
+    "audio": "data/work/s26/lombardgrid/audio/s26_p_brbc1s.wav",
+    "textgrid": "data/work/s26/lombardgrid/alignment/s26_p_brbc1s.json"
+  }
+]

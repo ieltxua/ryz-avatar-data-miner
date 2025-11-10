@@ -1,0 +1,4 @@
+pandas==2.2.2
+tqdm==4.66.5
+praat-textgrids==1.4.0
+click==8.1.7
